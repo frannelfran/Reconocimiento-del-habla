@@ -81,3 +81,6 @@ Para que estos scripts funcionen correctamente:
 3.  **Animator:** El `AnimatorController` de tus guerreros debe tener los Triggers exactos: "Atacar", "Defender", "muerte".
 
 ## Resultado
+
+https://github.com/user-attachments/assets/b0655dc0-84b4-4da7-a8d2-b9228e7e1d1f
+
